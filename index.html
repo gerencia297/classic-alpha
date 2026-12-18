@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Alpha</title>
+<meta name="claude:search" content="Página de presentación de Classic Alpha, una plataforma de inteligencia de mercado para autos clásicos, youngtimers y future classics en Argentina. Describe qué hace la aplicación, cómo usa datos de Mercado Libre en modo solo lectura y su política de privacidad. Estilo oscuro tipo terminal financiera, con capturas de la interfaz.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--bg2:#161b22;--card:#1c222b;--line:rgba(240,243,246,.08);--ink:#f0f3f6;--mut:#8b949e;--gold:#c9a96e;--up:#00d084;--down:#ff5c5c}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--gold)}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+nav{display:flex;align-items:center;gap:12px;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav img{width:36px;height:36px;border-radius:9px}
+nav b{font-weight:600;letter-spacing:.16em;font-size:14px}
+nav span{margin-left:auto;color:var(--mut);font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,56px);align-items:center}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 14px;max-width:68ch}
+.lead{font-size:18px;color:#c9d1d9}
+.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.fig{border-top:1px solid var(--line);padding-top:12px}
+.fig strong{display:block;font:500 30px/1.1 'JetBrains Mono',monospace;color:var(--gold)}
+.fig small{color:var(--mut);font-size:14px}
+.alt{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.item p{color:var(--mut);font-size:15px;margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.flow{display:grid;gap:10px;margin-top:20px}
+.step{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.step i{font:500 14px/36px 'JetBrains Mono',monospace;font-style:normal;width:36px;height:36px;text-align:center;border-radius:50%;background:rgba(201,169,110,.14);color:var(--gold)}
+.step p{margin:0;color:var(--mut);font-size:15px}
+ul.check{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+ul.check li{padding-left:28px;position:relative;color:#c9d1d9}
+ul.check li::before{content:"";position:absolute;left:4px;top:8px;width:12px;height:7px;border-left:2px solid var(--up);border-bottom:2px solid var(--up);transform:rotate(-45deg)}
+ul.no li::before{border:0;width:12px;height:2px;top:12px;background:var(--down);transform:none}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:26px}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:860px){.hero,.split,.shots{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.figs{grid-template-columns:minmax(0,1fr)}nav span{display:none}}
+</style>
+</head>
+<body>
+<nav><img src="logo.png" alt="Logo de Classic Alpha"><b>CLASSIC ALPHA</b><span>Inteligencia de mercado · Argentina</span></nav>
+
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Inteligencia de mercado para autos clásicos.</h1>
+      <p class="lead">Classic Alpha sigue el mercado argentino de clásicos, youngtimers y future classics: historial de precios de cada publicación, valuación por comparables y un radar que prioriza las unidades con margen real, ajustado a riesgo.</p>
+      <p>Es una herramienta de análisis para coleccionistas e inversores. No compra, no vende ni publica vehículos, y no contacta a vendedores.</p>
+      <div class="figs">
+        <div class="fig"><strong>51</strong><small>modelos en el catálogo inicial</small></div>
+        <div class="fig"><strong>USD</strong><small>con conversión histórica desde ARS</small></div>
+        <div class="fig"><strong>100%</strong><small>de cada cálculo, explicado</small></div>
+      </div>
+    </div>
+    <div>
+      <div class="shot"><img src="panorama.jpg" alt="Panel principal de Classic Alpha con indicadores de mercado y gráficos" width="1440" height="880"></div>
+      <div class="note">Interfaz real de la aplicación, mostrada con su espacio de demostración: las cifras son simuladas.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Qué hace</h2>
+    <p>Convierte avisos dispersos en información para decidir antes de invertir tiempo en revisar un auto.</p>
+    <div class="grid">
+      <div class="item"><h3>Historial de cada aviso</h3><p>Precio inicial, rebajas, republicaciones y cambios de estado, con la cotización del día de cada observación.</p></div>
+      <div class="item"><h3>Valuación por comparables</h3><p>Rango conservador, central y optimista a partir de unidades similares, con nivel de confianza y comparables visibles.</p></div>
+      <div class="item"><h3>Radar de oportunidades</h3><p>Unidades publicadas por debajo de su valor estimado, ordenadas por atractivo y riesgo, con precio máximo de compra.</p></div>
+      <div class="item"><h3>Motivación del vendedor</h3><p>Indicador de margen de negociación según antigüedad del aviso, rebajas y señales del texto.</p></div>
+      <div class="item"><h3>Calculadora de inversión</h3><p>Costos de puesta en valor, escenarios y sensibilidad de la rentabilidad según plazo y precio de venta.</p></div>
+      <div class="item"><h3>Seguimiento y alertas</h3><p>Listas de búsqueda por modelo, año o precio, con avisos dentro de la aplicación.</p></div>
+    </div>
+    <div class="shots">
+      <div class="shot"><img src="radar.jpg" alt="Radar de oportunidades con tarjetas de vehículos" width="1440" height="880" loading="lazy"></div>
+      <div class="shot"><img src="publicacion.jpg" alt="Ficha de una publicación con historial de precio" width="1440" height="880" loading="lazy"></div>
+    </div>
+    <div class="note">Capturas del espacio de demostración (datos simulados).</div>
+  </div>
+</section>
+
+<section class="band" id="mercadolibre">
+  <div class="wrap split">
+    <div>
+      <h2>Uso de la API de Mercado Libre</h2>
+      <p>Classic Alpha usará la API oficial únicamente en modo lectura, a través de OAuth, para consultar información pública de avisos de la categoría Autos y Camionetas: título, precio, moneda, año, kilometraje, ubicación y estado del aviso.</p>
+      <div class="flow">
+        <div class="step"><i>1</i><div><h3>Autorización</h3><p>El usuario autoriza la aplicación con su cuenta mediante el flujo OAuth oficial.</p></div></div>
+        <div class="step"><i>2</i><div><h3>Consulta</h3><p>El servidor consultará los avisos de los modelos seguidos, respetando los límites de uso de la API.</p></div></div>
+        <div class="step"><i>3</i><div><h3>Análisis</h3><p>Cada observación se guardará como historial para calcular valuaciones y tendencias.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <h3>Qué va a hacer</h3>
+      <ul class="check">
+        <li>Lee datos de publicaciones mediante endpoints oficiales y autorizados.</li>
+        <li>Guarda las credenciales solo en el servidor, cifradas, nunca en el navegador.</li>
+        <li>Enlaza siempre al aviso original en Mercado Libre.</li>
+      </ul>
+      <h3 style="margin-top:26px">Qué no va a hacer</h3>
+      <ul class="check no">
+        <li>No publica, modifica ni compra avisos, ni envía preguntas o mensajes.</li>
+        <li>No accede a datos personales de compradores ni a contactos de vendedores.</li>
+        <li>No hace scraping ni intenta eludir límites, bloqueos o controles de acceso.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="privacidad">
+  <div class="wrap">
+    <h2>Privacidad y datos</h2>
+    <div class="grid">
+      <div class="item"><h3>Datos que guarda</h3><p>Información de avisos de vehículos y el historial de sus precios. Los datos sensibles que carga un usuario, como el número de chasis, se cifran.</p></div>
+      <div class="item"><h3>Separación por cuenta</h3><p>Cada organización ve solo sus propios datos. Los datos de demostración están separados y rotulados como simulados.</p></div>
+      <div class="item"><h3>Revocación</h3><p>El usuario puede revocar el acceso en cualquier momento desde su cuenta de Mercado Libre; la aplicación deja de consultar en ese momento.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap">Classic Alpha · Plataforma de análisis de mercado de vehículos clásicos en Argentina. Aplicación en desarrollo.</div></footer>
+</body>
+</html>
